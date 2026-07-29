@@ -1,6 +1,6 @@
 # Zrzuty ekranu
 
-Cztery ekrany pokazujące, o co w Sarence chodzi: nie tylko **ile** trwa trasa, ale **na ile można jej zaufać** — czy przesiadki są pewne, co się stanie, gdy coś się spóźni, i jak punktualne są linie na tej trasie. (Zrzuty z aplikacji Android.)
+Ekrany pokazujące, o co w Sarence chodzi: nie tylko **ile** trwa trasa, ale **na ile można jej zaufać** — czy przesiadki są pewne, co się stanie, gdy coś się spóźni, i jak punktualne są linie na tej trasie. (Zrzuty z aplikacji Android.)
 
 <table>
   <tr>
@@ -37,6 +37,18 @@ Cztery ekrany pokazujące, o co w Sarence chodzi: nie tylko **ile** trwa trasa, 
       <img src="https://raw.githubusercontent.com/wiki/robmar-net/SarenkaWPodrozy/screen-miejsca.png" alt="Wyszukiwarka miejsc — przystanki i adresy" width="300"><br>
       <b>6. Wyszukiwarka miejsc</b><br>
       W jednej liście <b>przystanki</b> i <b>adresy</b> (Android: adresy z geoserwera Warszawy + OSM).
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <img src="https://raw.githubusercontent.com/wiki/robmar-net/SarenkaWPodrozy/screen-zatory.png" alt="Mapa zatorów — natężenie ruchu na sieci" width="300"><br>
+      <b>7. Mapa zatorów</b><br>
+      Natężenie ruchu na sieci — od <b>płynnie</b> po <b>paraliż</b> — z historii czasów przejazdu (czas przejazdu / płynność, nie opóźnienie rozkładowe).
+    </td>
+    <td width="50%" valign="top" align="center">
+      <img src="https://raw.githubusercontent.com/wiki/robmar-net/SarenkaWPodrozy/screen-arriveby.png" alt="Ustawienie przyjazdu na godzinę" width="300"><br>
+      <b>8. Przyjazd na godzinę</b><br>
+      Zamiast „Wyjazd teraz" ustawiasz <b>godzinę przyjazdu</b>, a Sarenka dobiera trasy tak, byś dotarł na czas.
     </td>
   </tr>
 </table>
