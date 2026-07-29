@@ -33,6 +33,7 @@ Link zadziała dopiero po dopisaniu Twojego konta Google do listy testerów.
 - **[O projekcie](O-projekcie)** — czym jest Sarenka i dla kogo.
 - **[Funkcje](Funkcje)** — planowanie tras, filtry, mapa zatorów, wyszukiwarka miejsc, kursy nocne.
 - **[Zrzuty ekranu](Zrzuty-ekranu)** — jak to wygląda w aplikacji.
+- **[Mapa zasięgu nocnego](Zasieg-nocny)** — jak daleko jest do nocnego przystanku.
 - **[Dane i atrybucja](Dane-i-atrybucja)** — źródła danych (ZTM/WTP, OpenStreetMap) i licencje.
 - **[FAQ](FAQ)** — najczęstsze pytania.
 - **[Historia zmian](Historia-zmian)** — co nowego.
@@ -40,6 +41,11 @@ Link zadziała dopiero po dopisaniu Twojego konta Google do listy testerów.
 ## W skrócie
 
 Wpisujesz **skąd** i **dokąd**, a Sarenka podpowiada trasy komunikacją miejską — z przystankami, przesiadkami, godzinami i przebiegiem na mapie. Możesz zawęzić wynik filtrami (środki transportu, liczba przesiadek, długość dojścia pieszo, „przyjazd na godzinę").
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/robmar-net/SarenkaWPodrozy/screen-szczegol.png" alt="Szczegół trasy — pewność przesiadki i okno przyjazdu" width="280"><br>
+  <sub><i>Szczegół trasy: pozycja na żywo, pewność przesiadki i „co, gdy się spóźnisz". Więcej → <a href="Zrzuty-ekranu">Zrzuty ekranu</a></i></sub>
+</p>
 
 > Sarenka jest projektem **nieoficjalnym** — nie jest serwisem ZTM ani WTP Warszawa.
 

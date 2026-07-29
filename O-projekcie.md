@@ -15,7 +15,12 @@ Dlatego przy każdej trasie pokazujemy nie jedną liczbę, lecz **sygnały pewno
 - **Punktualność i historia** — trasy uwzględniają, jak bardzo dana linia potrafi się wahać (na podstawie historii przejazdów), oraz aktualne **zatory** na drodze.
 - **Pozycja na żywo** i status każdego odcinka („wg rozkładu" vs dane na żywo).
 
-Krótko: **mniej niespodzianek na przystanku.** Zobacz to na ekranach → **[Zrzuty ekranu](Zrzuty-ekranu)**.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/robmar-net/SarenkaWPodrozy/screen-szczegol.png" alt="Szczegół trasy — werdykt, okno przyjazdu, pewność przesiadki 74% i co gdy się spóźnisz" width="300"><br>
+  <sub><i>Werdykt „Niepewna", okno przyjazdu, pozycja na żywo i karta przesiadki: „złapiesz 74%" + co, gdy nie zdążysz.</i></sub>
+</p>
+
+Krótko: **mniej niespodzianek na przystanku.** Zobacz więcej ekranów → **[Zrzuty ekranu](Zrzuty-ekranu)**.
 
 ## Dla kogo
 

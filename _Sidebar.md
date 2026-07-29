@@ -4,6 +4,7 @@
 - [O projekcie](O-projekcie)
 - [Funkcje](Funkcje)
 - [Zrzuty ekranu](Zrzuty-ekranu)
+- [Mapa zasięgu nocnego](Zasieg-nocny)
 - [Dane i atrybucja](Dane-i-atrybucja)
 - [FAQ](FAQ)
 - [Historia zmian](Historia-zmian)

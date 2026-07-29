@@ -1,28 +1,91 @@
 # Funkcje
 
 ## Planowanie tras „skąd → dokąd"
-Wyznaczanie tras komunikacją miejską na podstawie realnych rozkładów, z kilkoma wariantami do wyboru. Każdy wariant pokazuje czas przejazdu, listę przystanków, przesiadki i godziny.
+
+<table><tr>
+<td width="60%" valign="top">
+
+Wyznaczanie tras komunikacją miejską na podstawie realnych rozkładów, z kilkoma wariantami do wyboru. Każdy wariant ma **werdykt pewności** i pokazuje czas przejazdu, przystanki, przesiadki i godziny — a zamiast jednej godziny **okno przyjazdu** (realny rozrzut). Więcej o idei: **[O projekcie](O-projekcie)**.
+
+</td>
+<td width="40%" valign="top" align="center">
+<img src="https://raw.githubusercontent.com/wiki/robmar-net/SarenkaWPodrozy/screen-wyniki.png" alt="Warianty trasy z werdyktem pewności" width="260">
+</td>
+</tr></table>
 
 ## Filtry podróży
+
+<table><tr>
+<td width="60%" valign="top">
+
 Zawężanie wyników do własnych preferencji:
-- **środki transportu** (np. tylko metro i SKM, bez metra, autobusy + tramwaje),
-- **maksymalna liczba przesiadek**,
-- **maksymalna długość dojścia pieszo**,
-- **tempo marszu**,
+- **środki transportu** (np. tylko metro i SKM, bez metra, autobusy + tramwaje, linie nocne),
+- **ograniczenie liczby przesiadek**,
+- **limit długości dojścia pieszo**,
+- **tempo marszu** (wolno / średnio / szybko),
+- **omijanie korków** i **unikanie wybranej linii**,
 - **„przyjazd na godzinę"** — wynik dobrany tak, by dotrzeć na zadaną godzinę.
 
+</td>
+<td width="40%" valign="top" align="center">
+<img src="https://raw.githubusercontent.com/wiki/robmar-net/SarenkaWPodrozy/screen-filtry.png" alt="Panel filtrów wyszukiwania" width="260">
+</td>
+</tr></table>
+
 ## Mapa trasy
-Przystanki i przebieg linii na mapie — widać, którędy faktycznie jedzie trasa, nie tylko schemat.
+
+<table><tr>
+<td width="60%" valign="top">
+
+Przystanki i **realny przebieg linii na mapie** — widać, którędy faktycznie jedzie trasa, nie tylko schemat.
+
+</td>
+<td width="40%" valign="top" align="center">
+<img src="https://raw.githubusercontent.com/wiki/robmar-net/SarenkaWPodrozy/screen-mapa.png" alt="Trasa na mapie" width="260">
+</td>
+</tr></table>
 
 ## Mapa zatorów
-Kolorowa mapa natężenia ruchu na sieci — pokazuje, gdzie jest wolniej niż zwykle, na podstawie historii czasów przejazdu.
+
+<table><tr>
+<td width="60%" valign="top">
+
+Kolorowa mapa natężenia ruchu na sieci — od **płynnie** przez **umiarkowany zator** po **paraliż** — na podstawie historii czasów przejazdu (czas przejazdu / płynność, nie opóźnienie rozkładowe). Widać, gdzie o tej porze jest wolniej.
+
+</td>
+<td width="40%" valign="top" align="center">
+<img src="https://raw.githubusercontent.com/wiki/robmar-net/SarenkaWPodrozy/screen-zatory.png" alt="Mapa zatorów z legendą" width="260">
+</td>
+</tr></table>
 
 ## Wyszukiwarka miejsc
-Szukanie punktu startu/celu po nazwie: **przystanki** oraz **adresy**.
+
+<table><tr>
+<td width="60%" valign="top">
+
+Szukanie punktu startu i celu po nazwie: **przystanki** oraz **adresy**. Podpowiedzi pojawiają się już po kilku literach.
+
+</td>
+<td width="40%" valign="top" align="center">
+<img src="https://raw.githubusercontent.com/wiki/robmar-net/SarenkaWPodrozy/screen-miejsca.png" alt="Wyszukiwarka miejsc — podpowiedzi" width="260">
+</td>
+</tr></table>
 
 ## Kursy nocne
-Obsługa linii nocnych (N) — planowanie podróży również w godzinach nocnych.
+
+<table><tr>
+<td width="58%" valign="top">
+
+Obsługa linii nocnych (N) — planowanie podróży również w nocy. W nocy sieć jest rzadsza, więc aplikacja jest gotowa poprowadzić Cię dłuższym dojściem — a i tak **prawie cała Warszawa ma nocny przystanek w zasięgu ~30 minut** marszu.
+
+Zobacz **[Mapa zasięgu nocnego](Zasieg-nocny)**.
+
+</td>
+<td width="42%" valign="top" align="center">
+<a href="Zasieg-nocny"><img src="https://raw.githubusercontent.com/wiki/robmar-net/SarenkaWPodrozy/mapa-zasiegu-nocnego.png" alt="Mapa zasięgu autobusów nocnych" width="300"></a>
+</td>
+</tr></table>
 
 ---
 
-Szczegóły źródeł danych: **[Dane i atrybucja](Dane-i-atrybucja)**. Pytania: **[FAQ](FAQ)**.
+Jak to wygląda w całości: **[Zrzuty ekranu](Zrzuty-ekranu)**. Źródła danych: **[Dane i atrybucja](Dane-i-atrybucja)**. Pytania: **[FAQ](FAQ)**.
