@@ -32,6 +32,19 @@ Zawężanie wyników do własnych preferencji:
 </td>
 </tr></table>
 
+### „Przyjazd na godzinę"
+
+<table><tr>
+<td width="60%" valign="top">
+
+Zamiast „Wyjazd teraz" możesz ustawić **godzinę przyjazdu** — Sarenka dobierze trasy tak, byś dotarł na czas (np. na 02:00). Przydatne, gdy liczy się bycie na miejscu o konkretnej porze — spotkanie, ostatni nocny kurs, lotnisko.
+
+</td>
+<td width="40%" valign="top" align="center">
+<img src="https://raw.githubusercontent.com/wiki/robmar-net/SarenkaWPodrozy/screen-arriveby.png" alt="Ustawienie „Przyjazd o godzinie" w planerze" width="260">
+</td>
+</tr></table>
+
 ## Mapa trasy
 
 <table><tr>
