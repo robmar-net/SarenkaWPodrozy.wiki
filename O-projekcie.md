@@ -35,6 +35,13 @@ Krótko: **mniej niespodzianek na przystanku.** Zobacz więcej ekranów → **[Z
 
 Więcej o możliwościach: **[Funkcje](Funkcje)**. O źródłach danych: **[Dane i atrybucja](Dane-i-atrybucja)**.
 
+## Autor i kontakt
+
+Sarenkę tworzy i rozwija **Robert Maron**.
+Kontakt: **[robmar@architectureofvibes.com](mailto:robmar@architectureofvibes.com)**.
+
+© 2026 Robert Maron. Znak, ilustracje i aplikacja — wszelkie prawa zastrzeżone. Dane zewnętrzne na własnych licencjach — zob. **[Dane i atrybucja](Dane-i-atrybucja)**.
+
 ## Status
 
 Projekt jest rozwijany niezależnie i **nie jest** oficjalnym serwisem ZTM ani WTP Warszawa.
