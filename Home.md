@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/robmar-net/SarenkaWPodrozy/sarenka-banner.png" alt="Sarenka — sarenka z teczką „PRACA” na tle Warszawy (Pałac Kultury, Stare Miasto)" width="860">
+</p>
+
 # 🦌 Sarenka Warszawska — wiki
 
 Witaj w bazie wiedzy komunikatora miejskiego **Sarenka Warszawska** — aplikacji do planowania podróży komunikacją miejską w Warszawie.
