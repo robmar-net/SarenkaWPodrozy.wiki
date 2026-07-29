@@ -63,11 +63,11 @@ Kolorowa mapa natężenia ruchu na sieci — od **płynnie** przez **umiarkowany
 <table><tr>
 <td width="60%" valign="top">
 
-Szukanie punktu startu i celu po nazwie: **przystanki** oraz **adresy**. Podpowiedzi pojawiają się już po kilku literach.
+Szukanie punktu startu i celu po nazwie — w jednej liście **przystanki** i **adresy** (w wersji Android adresy pochodzą z geoserwera m.st. Warszawy i OSM). Podpowiedzi pojawiają się już po kilku literach.
 
 </td>
 <td width="40%" valign="top" align="center">
-<img src="https://raw.githubusercontent.com/wiki/robmar-net/SarenkaWPodrozy/screen-miejsca.png" alt="Wyszukiwarka miejsc — podpowiedzi" width="260">
+<img src="https://raw.githubusercontent.com/wiki/robmar-net/SarenkaWPodrozy/screen-miejsca.png" alt="Wyszukiwarka miejsc — przystanki i adresy w jednej liście" width="260">
 </td>
 </tr></table>
 
@@ -82,7 +82,7 @@ Zobacz **[Mapa zasięgu nocnego](Zasieg-nocny)**.
 
 </td>
 <td width="42%" valign="top" align="center">
-<a href="Zasieg-nocny"><img src="https://raw.githubusercontent.com/wiki/robmar-net/SarenkaWPodrozy/mapa-zasiegu-nocnego.png" alt="Mapa zasięgu autobusów nocnych" width="300"></a>
+<img src="https://raw.githubusercontent.com/wiki/robmar-net/SarenkaWPodrozy/screen-noc.png" alt="Warianty trasy w nocy — linie N z werdyktem pewności" width="260">
 </td>
 </tr></table>
 

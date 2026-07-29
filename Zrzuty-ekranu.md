@@ -27,6 +27,18 @@ Cztery ekrany pokazujące, o co w Sarence chodzi: nie tylko **ile** trwa trasa, 
       Realny przebieg trasy z przystankami — od <b>Skąd</b> do <b>Dokąd</b>.
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <img src="https://raw.githubusercontent.com/wiki/robmar-net/SarenkaWPodrozy/screen-noc.png" alt="Warianty trasy w nocy — linie N" width="300"><br>
+      <b>5. Kursy nocne</b><br>
+      Planowanie w nocy liniami <b>N</b> — z werdyktem pewności (🐱 „Pewna", 😐 „Niepewna") tak samo jak w dzień.
+    </td>
+    <td width="50%" valign="top" align="center">
+      <img src="https://raw.githubusercontent.com/wiki/robmar-net/SarenkaWPodrozy/screen-miejsca.png" alt="Wyszukiwarka miejsc — przystanki i adresy" width="300"><br>
+      <b>6. Wyszukiwarka miejsc</b><br>
+      W jednej liście <b>przystanki</b> i <b>adresy</b> (Android: adresy z geoserwera Warszawy + OSM).
+    </td>
+  </tr>
 </table>
 
 ---
