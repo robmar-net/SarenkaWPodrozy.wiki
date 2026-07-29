@@ -4,6 +4,12 @@
 
 # 🦌 Sarenka w podróży — wiki
 
+> **Czy Twoja apka do planowania dojazdu proponuje Ci minutową przesiadkę z autobusu, który od dwóch lat nigdy nie zdążył na czas, na pociąg jeżdżący raz na godzinę — i reklamuje to jako „najlepszy dojazd"?** Chowając przy okazji metro, które kursuje w tym czasie co 3 minuty? Tylko dlatego, że na całej, 30‑minutowej trasie ten domek z kart z autobusu i pociągu obiecuje być szybszy… o 30 sekund?
+>
+> Jeśli tak — może zechcesz zerknąć, co robimy w Sarence.
+>
+> Czy jest już dużo lepsza? Chyba nie. Ale **rozumiemy problem stabilności przesiadek i ryzyka** — i budujemy planer, który **SIĘ POSTARA LEPIEJ**.
+
 Witaj w bazie wiedzy komunikatora miejskiego **Sarenka w podróży** — aplikacji do planowania podróży komunikacją miejską w Warszawie.
 
 To miejsce tłumaczy, **co aplikacja potrafi**, **skąd bierze dane** i **jak działa planowanie tras**, oraz zbiera nowości i najczęstsze pytania.
