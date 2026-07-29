@@ -1,6 +1,6 @@
 # O projekcie
 
-**Sarenka Warszawska** to planer podróży komunikacją miejską po Warszawie. Celem projektu jest proste, szybkie i czytelne odpowiadanie na pytanie: **„jak dojadę stąd tam?"** — z uwzględnieniem realnych rozkładów, przesiadek i dojścia pieszo.
+**Sarenka w podróży** to planer podróży komunikacją miejską po Warszawie. Celem projektu jest proste, szybkie i czytelne odpowiadanie na pytanie: **„jak dojadę stąd tam?"** — z uwzględnieniem realnych rozkładów, przesiadek i dojścia pieszo.
 
 ## Po co Sarenka — pewność, nie tylko najkrótszy czas
 
