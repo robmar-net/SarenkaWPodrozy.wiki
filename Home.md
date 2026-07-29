@@ -34,7 +34,8 @@ Link zadziała dopiero po dopisaniu Twojego konta Google do listy testerów.
 - **[Funkcje](Funkcje)** — planowanie tras, filtry, mapa zatorów, wyszukiwarka miejsc, kursy nocne.
 - **[Zrzuty ekranu](Zrzuty-ekranu)** — jak to wygląda w aplikacji.
 - **[Mapa zasięgu nocnego](Zasieg-nocny)** — jak daleko jest do nocnego przystanku.
-- **[Dane i atrybucja](Dane-i-atrybucja)** — źródła danych (ZTM/WTP, OpenStreetMap) i licencje.
+- **[Dane i atrybucja](Dane-i-atrybucja)** — źródła danych i map (ZTM/WTP, Apple Maps / OpenStreetMap).
+- **[iOS vs Android](Porownanie-iOS-Android)** — skrót różnic między wersjami.
 - **[FAQ](FAQ)** — najczęstsze pytania.
 - **[Historia zmian](Historia-zmian)** — co nowego.
 

@@ -6,6 +6,7 @@
 - [Zrzuty ekranu](Zrzuty-ekranu)
 - [Mapa zasięgu nocnego](Zasieg-nocny)
 - [Dane i atrybucja](Dane-i-atrybucja)
+- [iOS vs Android](Porownanie-iOS-Android)
 - [FAQ](FAQ)
 - [Historia zmian](Historia-zmian)
 
