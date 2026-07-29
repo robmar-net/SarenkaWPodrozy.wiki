@@ -2,6 +2,21 @@
 
 **Sarenka Warszawska** to planer podróży komunikacją miejską po Warszawie. Celem projektu jest proste, szybkie i czytelne odpowiadanie na pytanie: **„jak dojadę stąd tam?"** — z uwzględnieniem realnych rozkładów, przesiadek i dojścia pieszo.
 
+## Po co Sarenka — pewność, nie tylko najkrótszy czas
+
+Większość planerów pokazuje najkrótszy czas i na tym kończy. W praktyce liczy się co innego: **na ile realnie można tej trasie zaufać.** Czy zdążę na przesiadkę? Co, jeśli autobus się spóźni? Jak punktualna jest ta linia o tej porze? Sarenka jest pomyślana tak, żeby odpowiadać właśnie na te pytania — żebyś wychodząc z domu wiedział nie tylko *którędy*, ale i *na ile bezpiecznie*.
+
+Dlatego przy każdej trasie pokazujemy nie jedną liczbę, lecz **sygnały pewności**:
+
+- **Werdykt trasy** — czytelny znak, na ile plan jest bezpieczny (np. „Pewna" / „😐 Niepewna").
+- **Okno przyjazdu zamiast jednej godziny** — np. „na miejscu 18:08–18:13", „u celu za 18–23 min" — realny rozrzut, a nie optymistyczny punkt.
+- **Pewność przesiadki** — szansa złapania kolejnego pojazdu wyrażona wprost (np. „złapiesz 74%"), z marginesem czasu i wyjaśnieniem ryzyka z obu stron (spóźnienie pojazdu + jak często jeździ następny).
+- **Co, gdy się spóźnisz** — jeśli nie zdążysz na przesiadkę, od razu widzisz, za ile jedzie następny.
+- **Punktualność i historia** — trasy uwzględniają, jak bardzo dana linia potrafi się wahać (na podstawie historii przejazdów), oraz aktualne **zatory** na drodze.
+- **Pozycja na żywo** i status każdego odcinka („wg rozkładu" vs dane na żywo).
+
+Krótko: **mniej niespodzianek na przystanku.** Zobacz to na ekranach → **[Zrzuty ekranu](Zrzuty-ekranu)**.
+
 ## Dla kogo
 
 - Dla mieszkańców i osób odwiedzających Warszawę, które poruszają się autobusami, tramwajami, metrem i SKM.

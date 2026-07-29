@@ -3,6 +3,7 @@
 - [Strona główna](Home)
 - [O projekcie](O-projekcie)
 - [Funkcje](Funkcje)
+- [Zrzuty ekranu](Zrzuty-ekranu)
 - [Dane i atrybucja](Dane-i-atrybucja)
 - [FAQ](FAQ)
 - [Historia zmian](Historia-zmian)
