@@ -32,6 +32,7 @@ Link zadziała dopiero po dopisaniu Twojego konta Google do listy testerów.
 - **[Dołącz do testów](#-dołącz-do-testów)** — iOS (TestFlight) i Android.
 - **[O projekcie](O-projekcie)** — czym jest Sarenka i dla kogo.
 - **[Funkcje](Funkcje)** — planowanie tras, filtry, mapa zatorów, wyszukiwarka miejsc, kursy nocne.
+- **[Statystyki opóźnień](Statystyki-opoznien)** — jak liczymy pewność trasy (dla dociekliwych).
 - **[Zrzuty ekranu](Zrzuty-ekranu)** — jak to wygląda w aplikacji.
 - **[Mapa zasięgu nocnego](Zasieg-nocny)** — jak daleko jest do nocnego przystanku.
 - **[Dane i atrybucja](Dane-i-atrybucja)** — źródła danych i map (ZTM/WTP, Apple Maps / OpenStreetMap).

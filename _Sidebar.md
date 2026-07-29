@@ -3,6 +3,7 @@
 - [Strona główna](Home)
 - [O projekcie](O-projekcie)
 - [Funkcje](Funkcje)
+- [Statystyki opóźnień](Statystyki-opoznien)
 - [Zrzuty ekranu](Zrzuty-ekranu)
 - [Mapa zasięgu nocnego](Zasieg-nocny)
 - [Dane i atrybucja](Dane-i-atrybucja)
