@@ -38,17 +38,17 @@ Ta sama statystyka napędza **[mapę zatorów](Funkcje#mapa-zatorów)**: dla ka�
 
 ---
 
-## 6. Co dalej — „sygnał świeżości" (w przygotowaniu)
+## 6. „Sygnał świeżości" (recency) — wdrożone, w fazie pomiaru
 
-Obecny histogram ma jedną wadę: **nigdy nie zapomina** — pomiar sprzed miesiąca waży tyle samo, co wczorajszy. To dobre na stabilność, ale **wolno adaptuje się do zmian reżimu**: początek/koniec remontu, nowy buspas, zmiana organizacji ruchu. Stare próbki ciągną medianę ku nieaktualnej rzeczywistości.
+Zwykły histogram ma jedną wadę: **nigdy nie zapomina** — pomiar sprzed miesiąca waży tyle samo, co wczorajszy. To dobre na stabilność, ale **wolno adaptuje się do zmian reżimu**: początek/koniec remontu, nowy buspas, zmiana organizacji ruchu. Stare próbki ciągną medianę ku nieaktualnej rzeczywistości.
 
-Zaprojektowaliśmy dodatkowy **sygnał świeżości** (recency): drugi, „świeży" histogram, w którym starsze pomiary **wykładniczo tracą na wadze** (EWMA per kubełek) z konfigurowalnym **half-life** (rzędu 2–4 tygodni). Kluczowe założenia:
+Dlatego dołożyliśmy **sygnał świeżości** (recency): drugi, „świeży" histogram, w którym starsze pomiary **wykładniczo tracą na wadze** (EWMA per kubełek) z konfigurowalnym **half-life** (rzędu 2–4 tygodni). Kluczowe założenia:
 
 - **Wykładniczy zanik zamiast twardego „okna 7 dni".** Twarde okno wyrzuciłoby zbyt wiele próbek i bramka (~30) przestałaby się zapełniać. Zanik nie wyrzuca próbek — waży starsze mniej — więc **efektywna liczba próbek** zostaje wysoka.
 - **Miękkie łączenie (blend).** Estymatę świeżą łączymy z historyczną, ważąc **efektywną liczbą próbek** (`N_eff`): mało świeżych danych → zostajemy przy historii (samo-zachowawczo); dużo → pochylamy się ku świeżym.
-- **Najpierw mierz, potem włączaj (dark-ship).** Mechanizm dostaje się na produkcję **wyłączony**: liczymy różnicę „świeże vs historyczne" i logujemy ją. Włączamy dopiero, gdy dane pokażą, że reżimy realnie i często się zmieniają — inaczej dokładanie świeżości tylko dodałoby szum.
+- **Najpierw mierz, potem włączaj (dark-ship).** Mechanizm trafił na produkcję **domyślnie wyłączony**: kod zbierający i porównujący „świeże vs historyczne" **już działa na serwerze i loguje różnicę**, ale nie zmienia jeszcze wyników tras. Włączymy wpływ na trasy dopiero, gdy pomiary pokażą, że reżimy realnie i często się zmieniają — inaczej dokładanie świeżości tylko dodałoby szum.
 
-To zmiana **wewnętrzna** (jakość ETA), bez nowych pól w aplikacji.
+To zmiana **wewnętrzna** (jakość ETA), bez nowych pól w aplikacji — dopóki działa w trybie pomiaru, trasy wyglądają dokładnie tak samo jak wcześniej.
 
 ### Podstawy teoretyczne (literatura)
 
