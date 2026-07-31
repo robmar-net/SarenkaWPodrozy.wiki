@@ -13,6 +13,7 @@ Obie wersje korzystają z **tego samego serwera i silnika tras**, więc planowan
 | **Mapa zatorów** | ✅ (Apple Maps) | ✅ (MapLibre/OpenFreeMap) |
 | **Wyszukiwarka miejsc (adresy + przystanki)** | podstawowa (Apple) | **rozszerzona** (geoserwer Warszawy + OSM) |
 | **Kursy nocne** | ✅ | ✅ |
+| **[Towarzysz podróży](Towarzysz-podrozy)** (przypomnienia i szacunki w trakcie jazdy) | ✅ | planowane |
 | **Dostęp do testów** | [TestFlight](https://testflight.apple.com/join/XYAcqgjy) | [na zaproszenie (mail)](Home#-dołącz-do-testów) |
 
 Różnice w źródłach danych opisuje strona **[Dane i atrybucja](Dane-i-atrybucja)**. Jak dołączyć do testów: **[Dołącz do testów](Home#-dołącz-do-testów)**.
