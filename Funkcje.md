@@ -102,3 +102,9 @@ Zobacz **[Mapa zasięgu nocnego](Zasieg-nocny)**.
 ---
 
 Jak to wygląda w całości: **[Zrzuty ekranu](Zrzuty-ekranu)**. Źródła danych: **[Dane i atrybucja](Dane-i-atrybucja)**. Pytania: **[FAQ](FAQ)**.
+
+## Towarzysz podróży (iOS)
+
+Aktywny pomocnik w czasie jazdy: rozpoznaje z lokalizacji, że jedziesz jedną z wyszukanych tras, przypomina o **wyjściu z domu**, o **przesiadce** i **dojeździe**, i pokazuje na żywo **ile do celu** oraz **o której** będziesz na miejscu. Domyślnie wyłączony; wszystko liczone na urządzeniu. Na razie **tylko iOS**.
+
+➡️ Szczegóły i jak włączyć: **[Towarzysz podróży](Towarzysz-podrozy)**.
