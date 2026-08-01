@@ -33,9 +33,16 @@ Potrzebujesz aplikacji **TestFlight** z App Store — otwarcie linku na iPhonie 
 
 Link zadziała dopiero po dopisaniu Twojego konta Google do listy testerów.
 
+### 🌐 WWW / przeglądarka — bez instalacji
+Wersja przeglądarkowa jest **bardzo wstępna** — działa planowanie, wyniki, szczegóły trasy, mapa trasy i mapa zatorów, ale wiele rzeczy jeszcze się zmieni.
+
+**➡️ https://sarenka-web.fly.dev/**
+
+Nic nie musisz instalować — działa na telefonie i na komputerze.
+
 ## Spis treści
 
-- **[Dołącz do testów](#-dołącz-do-testów)** — iOS (TestFlight) i Android.
+- **[Dołącz do testów](#-dołącz-do-testów)** — iOS (TestFlight), Android i przeglądarka.
 - **[O projekcie](O-projekcie)** — czym jest Sarenka i dla kogo.
 - **[Funkcje](Funkcje)** — planowanie tras, filtry, mapa zatorów, wyszukiwarka miejsc, kursy nocne.
 - **[Statystyki opóźnień](Statystyki-opoznien)** — jak liczymy pewność trasy (dla dociekliwych).

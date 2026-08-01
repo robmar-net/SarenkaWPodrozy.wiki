@@ -6,6 +6,9 @@ Nie. To niezależny, nieoficjalny projekt korzystający z otwartych danych.
 ### Skąd biorą się rozkłady?
 Z otwartych danych GTFS komunikacji miejskiej Warszawy. Zobacz **[Dane i atrybucja](Dane-i-atrybucja)**.
 
+### Czy jest wersja na komputer albo w przeglądarce?
+Jest — bardzo wstępna, w fazie testów: **https://sarenka-web.fly.dev/**. Nic nie trzeba instalować, działa na telefonie i na komputerze.
+
 ### Czy działa w nocy?
 Tak — Sarenka planuje podróże również liniami nocnymi (N).
 
