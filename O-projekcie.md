@@ -4,7 +4,7 @@
 
 ## Po co Sarenka — pewność, nie tylko najkrótszy czas
 
-Większość planerów pokazuje najkrótszy czas i na tym kończy. W praktyce liczy się co innego: **na ile realnie można tej trasie zaufać.** Czy zdążę na przesiadkę? Co, jeśli autobus się spóźni? Jak punktualna jest ta linia o tej porze? Sarenka jest pomyślana tak, żeby odpowiadać właśnie na te pytania — żebyś wychodząc z domu wiedział nie tylko *którędy*, ale i *na ile bezpiecznie*.
+Większość planerów pokazuje najkrótszy czas i na tym kończy. W praktyce liczy się co innego: **na ile realnie można tej trasie zaufać.** Czy zdążę na przesiadkę? Co, jeśli autobus się spóźni? Jak punktualna jest ta linia o tej porze? Sarenka jest pomyślana tak, żeby odpowiadać właśnie na te pytania — żeby wychodząc z domu wiedzieć nie tylko *którędy*, ale i *na ile bezpiecznie*.
 
 Dlatego przy każdej trasie pokazujemy nie jedną liczbę, lecz **sygnały pewności**:
 

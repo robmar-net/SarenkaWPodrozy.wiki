@@ -48,7 +48,7 @@ Ekrany pokazujące, o co w Sarence chodzi: nie tylko **ile** trwa trasa, ale **n
     <td width="50%" valign="top" align="center">
       <img src="https://raw.githubusercontent.com/wiki/robmar-net/SarenkaWPodrozy/screen-arriveby.png" alt="Ustawienie przyjazdu na godzinę" width="300"><br>
       <b>8. Przyjazd na godzinę</b><br>
-      Zamiast „Wyjazd teraz" ustawiasz <b>godzinę przyjazdu</b>, a Sarenka dobiera trasy tak, byś dotarł na czas.
+      Zamiast „Wyjazd teraz" ustawiasz <b>godzinę przyjazdu</b>, a Sarenka dobiera trasy tak, żeby dotrzeć na czas.
     </td>
   </tr>
 </table>
