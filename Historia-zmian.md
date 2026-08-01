@@ -3,6 +3,7 @@
 Wybrane nowości w Sarence (strona żywa — uzupełniana z czasem).
 
 ## Ostatnie usprawnienia
+- **Towarzysz podróży — alerty o utrudnieniach (iOS)** — w trakcie śledzonej podróży Sarenka ostrzega, gdy na Twojej linii pojawi się nowe utrudnienie WTP. Zob. [Towarzysz podróży](Towarzysz-podrozy).
 - **Towarzysz podróży (iOS)** — przypomnienia o wyjściu z domu / przesiadce / dojeździe i szacunki na żywo (do celu, ETA) w trakcie jazdy. Zob. [Towarzysz podróży](Towarzysz-podrozy).
 - **Wyszukiwarka miejsc** — szukanie startu/celu po przystankach i adresach.
 - **Mapa trasy** — przystanki i realny przebieg linii na mapie.
