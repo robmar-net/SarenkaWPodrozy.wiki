@@ -1,6 +1,12 @@
 # 🧭 Towarzysz podróży
 
-> **Na razie tylko iOS** (iPhone). Wersja na Androida jest w planach — zob. **[iOS vs Android](Porownanie-iOS-Android)**.
+> **Pełna funkcja jest na razie tylko na iOS** (iPhone). Wersja na Androida jest w planach.
+> W przeglądarce działa jej **fragment**: na mapie trasy widzisz, gdzie jesteś („Jesteś przy…",
+> „Jedziesz…") — ale przeglądarka **o niczym nie przypomina**. Zob.
+> **[iOS vs Android](Porownanie-iOS-Android)**.
+>
+> **Prace trwają i zakres się zmienia.** Ta strona opisuje stan na dziś, nie obietnicę —
+> najwięcej zmienia się w wersji na Androida i w przeglądarce.
 
 „Towarzysz podróży" sprawia, że Sarenka aktywnie pomaga Ci w czasie jazdy: sama rozpoznaje z lokalizacji, że jedziesz jedną z **wyszukanych** tras, przypomina o **wyjściu z domu**, o **przesiadce** i o **dojeździe**, oraz pokazuje na żywo **ile zostało do celu** i **o której będziesz na miejscu**.
 
