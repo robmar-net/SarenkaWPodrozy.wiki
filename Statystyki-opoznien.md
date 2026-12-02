@@ -6,6 +6,8 @@ Werdykt pewności („Pewna" / „Niepewna"), **okno przyjazdu** i **szansa zła
 
 Sarenka obserwuje ruch pojazdów komunikacji miejskiej i z kolejnych pozycji wylicza **realny czas przejazdu poszczególnych odcinków** trasy (od przystanku do przystanku, dla konkretnej linii i jej wariantu). To surowiec: strumień pomiarów „ile naprawdę zajął ten odcinek o tej porze".
 
+> **Grudzień 2026 — pomiary od nowa.** Część pomiarów obejmowała tylko odstęp między kolejnymi sygnałami pozycji pojazdu zamiast pełnego przejazdu od przystanku do przystanku, więc czasy wychodziły za krótkie. Sposób liczenia jest poprawiony, a dawne pomiary usunięte. Statystyki budują się od nowa i do czasu zebrania ~30 pomiarów w danym kubełku trasa uczciwie opiera się na rozkładzie (zob. punkt 3).
+
 ## 2. Jak agregujemy — histogramy zamiast średniej
 
 Pojedyncza średnia kłamie (jeden korek zawyża ją na długo). Dlatego dla każdego **odcinka** trzymamy **histogram** czasów przejazdu:
